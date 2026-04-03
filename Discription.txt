@@ -1,0 +1,28 @@
+Name : Rakesh M Angadi
+Start Date : 14/11/2025
+End Date : 1/12/2025
+
+Description : 
+         ID3 is a metadata container most often used in conjunction with the MP3 audio file format. It 
+allows information such as the title, artist, album, track number, and other information about the file 
+to be stored in the file itself.
+         The MP3 Tag Reader project in C is a software which will read and display MP3 (ID3) tag information from MP3 files. 
+The software will be desktop based and not web based. The project will be useful to individuals who wish to view 
+and collect MP3 tag data. This project can be extended to implement a tag editor, wherein users can modify mp3 tag information.
+
+Sample Input : 
+            To view please pass like: ./a.out -v mp3file_name
+            To edit please pass like: ./a.out -e -t/-a/-A/-y/-T/-c mp3filename
+
+
+Sample Output : 
+                ------------------------------------------------------------------------
+                MP3 Tag Reader for ID3v3
+                ------------------------------------------------------------------------
+                TITLE     :    yo yo
+                ARTIST    :    Yo Yo Honey Singh - [SongsPk.CC]
+                ALBUM     :    My_Songs
+                YEAR      :    2015
+                Track     :    Bollywood Music - [SongsPk.CC]
+                COMPOSER  :    eng Downloaded From SongsPk.CC
+                --------------------------------------------------------------------
